@@ -120,12 +120,12 @@
       "author": "Addy Osmani (addyosmani) — \"web-quality-skills\"",
       "license": "MIT",
       "sourceUrl": "https://github.com/addyosmani/web-quality-skills",
-      "upstreamCommit": "95d6e255afe1596b557d7a8498517884438f5b3a",
+      "upstreamCommit": "afa8da942115f2961fdbfa80807ea0b232ff6c00",
       "upstreamPath": "skills/accessibility",
       "topics": [],
-      "contentHash": "3b85f1b6d0774d5b9a8030e2e65b1a99c3fa6c33b1458ab7908c3c000a660d4b",
-      "byteAudit": "vendored-match",
-      "catalogRevision": 2,
+      "contentHash": "a674e77a4e3980130ddbb45283fa204ab2c2dd7d91256d40c6fc0541d627489b",
+      "byteAudit": "upstream-differs",
+      "catalogRevision": 3,
       "reviewed": {
         "by": "owner",
         "date": "2026-07-26",
@@ -140,14 +140,14 @@
       "author": "LambdaTest",
       "license": "MIT",
       "sourceUrl": "https://github.com/LambdaTest/agent-skills",
-      "upstreamCommit": "0491a3a29aa18558d2c3c64ff09367adb976c56f",
+      "upstreamCommit": "255b20e66d02f44c40c832b7712272ce76b9fd81",
       "upstreamPath": "accessibility-skill",
       "topics": [
         "build"
       ],
-      "contentHash": "30884dd03bc82c52a74547f5eb6ba7459f74b17e3d46c2d18fb30ef8acc87961",
+      "contentHash": "677906c242181e82e40bdefc74d48300a6a529ca87f943dc77463188bf3c0c45",
       "byteAudit": "upstream-differs",
-      "catalogRevision": 1,
+      "catalogRevision": 2,
       "reviewed": {
         "by": "claude-autonomous-program",
         "date": "2026-08-05",
@@ -624,14 +624,14 @@
       "author": "microsoft",
       "license": "MIT",
       "sourceUrl": "https://github.com/microsoft/skills",
-      "upstreamCommit": "1f28ae4c5e5edc2cbe10b3756a20524fc92cee07",
+      "upstreamCommit": "97ff865966d669c47be27703977f30df64d3533b",
       "upstreamPath": ".github/plugins/azure-skills/skills/airunway-aks-setup",
       "topics": [
         "ops"
       ],
-      "contentHash": "01766b9d17d7af37ce11229e9ffe80b867fabd7a38b780c9a150f3a64ac4dd64",
+      "contentHash": "1851c47a36ed9d31eae403405a9dba8941fb25cf20c81bacb15f05c58c86f987",
       "byteAudit": "upstream-differs",
-      "catalogRevision": 1,
+      "catalogRevision": 2,
       "reviewed": {
         "by": "claude-autonomous-program",
         "date": "2026-08-05",
@@ -666,7 +666,7 @@
       "author": "Meng To",
       "license": "MIT",
       "sourceUrl": "https://github.com/MengTo/Skills",
-      "upstreamCommit": "46abf7860d716c33de8217b6ff9f75debf28afaf",
+      "upstreamCommit": "6f5ed48224e2ae56f5f9b18cbbd804dbfc233076",
       "upstreamPath": "agent-skills/web-design/ambient-section-particles",
       "upstreamPaths": [
         {
@@ -684,7 +684,7 @@
       ],
       "contentHash": "00bd8f334b8cd0f2216a277db083c367ab2dbde08a0e14f53b82f6fae5e55d22",
       "byteAudit": "upstream-differs",
-      "catalogRevision": 1,
+      "catalogRevision": 2,
       "reviewed": {
         "by": "owner",
         "date": "2026-08-04",
@@ -703,7 +703,7 @@
       "author": "Meng To",
       "license": "MIT",
       "sourceUrl": "https://github.com/MengTo/Skills",
-      "upstreamCommit": "46abf7860d716c33de8217b6ff9f75debf28afaf",
+      "upstreamCommit": "6f5ed48224e2ae56f5f9b18cbbd804dbfc233076",
       "upstreamPath": "agent-skills/web-design/animation-on-scroll",
       "upstreamPaths": [
         {
@@ -717,7 +717,7 @@
       ],
       "contentHash": "70b7ba6408471e31b08481ab89d5567db4d8ed94661706665edd178988644a17",
       "byteAudit": "upstream-differs",
-      "catalogRevision": 1,
+      "catalogRevision": 2,
       "reviewed": {
         "by": "owner",
         "date": "2026-08-04",
@@ -735,7 +735,7 @@
       "author": "Meng To",
       "license": "MIT",
       "sourceUrl": "https://github.com/MengTo/Skills",
-      "upstreamCommit": "46abf7860d716c33de8217b6ff9f75debf28afaf",
+      "upstreamCommit": "6f5ed48224e2ae56f5f9b18cbbd804dbfc233076",
       "upstreamPath": "agent-skills/web-design/animation-systems",
       "upstreamPaths": [
         {
@@ -749,7 +749,7 @@
       ],
       "contentHash": "0ae1b672f5aed0c81f43ecd1394e40ba6f2caa4f8dc690d4474329b116b2b5ed",
       "byteAudit": "upstream-differs",
-      "catalogRevision": 1,
+      "catalogRevision": 2,
       "reviewed": {
         "by": "owner",
         "date": "2026-08-04",
@@ -767,14 +767,14 @@
       "author": "anthropics",
       "license": "Apache-2.0",
       "sourceUrl": "https://github.com/anthropics/skills",
-      "upstreamCommit": "b29e7cf65e5cb78a5ac33d582270551bc74a14eb",
+      "upstreamCommit": "c82f95bc9d46711013adb11f692bcd915f559ce0",
       "upstreamPath": "skills/claude-api",
       "topics": [
         "build"
       ],
-      "contentHash": "90b8cdbfd2cfc922b2ef48a708fd9a17356888b741ac915062d047ccc6fcbf6a",
+      "contentHash": "f4150078d455a373b283b04b6f91f8279851c911d114ef6194770dea8d801017",
       "byteAudit": "upstream-differs",
-      "catalogRevision": 1,
+      "catalogRevision": 2,
       "reviewed": {
         "by": "owner-selection",
         "date": "2026-07-26",
@@ -811,14 +811,14 @@
       "author": "LambdaTest",
       "license": "MIT",
       "sourceUrl": "https://github.com/LambdaTest/agent-skills",
-      "upstreamCommit": "0491a3a29aa18558d2c3c64ff09367adb976c56f",
+      "upstreamCommit": "255b20e66d02f44c40c832b7712272ce76b9fd81",
       "upstreamPath": "api-skill/ai-based-api",
       "topics": [
         "build"
       ],
-      "contentHash": "7848ef47be94454b480417930068482012387d863508c83e5d8ee1f762977fa9",
+      "contentHash": "c71dd19344881629ec94848f09d47863b4d1dc026f654e7950fe52c534ae2cc8",
       "byteAudit": "upstream-differs",
-      "catalogRevision": 1,
+      "catalogRevision": 2,
       "reviewed": {
         "by": "claude-autonomous-program",
         "date": "2026-08-05",
@@ -833,14 +833,14 @@
       "author": "LambdaTest",
       "license": "MIT",
       "sourceUrl": "https://github.com/LambdaTest/agent-skills",
-      "upstreamCommit": "0491a3a29aa18558d2c3c64ff09367adb976c56f",
+      "upstreamCommit": "255b20e66d02f44c40c832b7712272ce76b9fd81",
       "upstreamPath": "api-skill/api-analyzer",
       "topics": [
         "build"
       ],
-      "contentHash": "f8aa6c40e7fdfff9b9cd3334e17a2f5ae8c009a0cb12803d4becad1fa8e47b46",
+      "contentHash": "c76a8483282cadc9b55fdb88c3c33900502ad64be6ced24f8856a456c3d0e8a8",
       "byteAudit": "upstream-differs",
-      "catalogRevision": 1,
+      "catalogRevision": 2,
       "reviewed": {
         "by": "claude-autonomous-program",
         "date": "2026-08-05",
@@ -855,14 +855,14 @@
       "author": "LambdaTest",
       "license": "MIT",
       "sourceUrl": "https://github.com/LambdaTest/agent-skills",
-      "upstreamCommit": "0491a3a29aa18558d2c3c64ff09367adb976c56f",
+      "upstreamCommit": "255b20e66d02f44c40c832b7712272ce76b9fd81",
       "upstreamPath": "api-skill/api-compliance",
       "topics": [
         "build"
       ],
-      "contentHash": "fca316ccfdb6dbb183196fe78a9a43f132ca7d31cb9030846db9e800f386b625",
+      "contentHash": "97dd42ce0c0171da4d0f1f960ee74e2778f9a2946d88afbbdbd5bb878388ed51",
       "byteAudit": "upstream-differs",
-      "catalogRevision": 1,
+      "catalogRevision": 2,
       "reviewed": {
         "by": "claude-autonomous-program",
         "date": "2026-08-05",
@@ -877,14 +877,14 @@
       "author": "LambdaTest",
       "license": "MIT",
       "sourceUrl": "https://github.com/LambdaTest/agent-skills",
-      "upstreamCommit": "0491a3a29aa18558d2c3c64ff09367adb976c56f",
+      "upstreamCommit": "255b20e66d02f44c40c832b7712272ce76b9fd81",
       "upstreamPath": "api-skill/api-designer",
       "topics": [
         "build"
       ],
-      "contentHash": "400ec415f90e0f07896a208955630643d660b84722ee37e3a7c860d79272e858",
+      "contentHash": "a70dde17bc70ad81d3d765cc4b55530534f62950008989207fa5aabf3ea184e9",
       "byteAudit": "upstream-differs",
-      "catalogRevision": 1,
+      "catalogRevision": 2,
       "reviewed": {
         "by": "claude-autonomous-program",
         "date": "2026-08-05",
@@ -899,14 +899,14 @@
       "author": "LambdaTest",
       "license": "MIT",
       "sourceUrl": "https://github.com/LambdaTest/agent-skills",
-      "upstreamCommit": "0491a3a29aa18558d2c3c64ff09367adb976c56f",
+      "upstreamCommit": "255b20e66d02f44c40c832b7712272ce76b9fd81",
       "upstreamPath": "api-skill/api-documentation",
       "topics": [
         "build"
       ],
-      "contentHash": "65af32b5ab528206f45f527b969ee42107a69fad6ee6edd1df8d2e8d0fd6dba7",
+      "contentHash": "ecce1dec6b223a3ad61fee20bf7040ef268b3d2b143a31aca9d4afcf3e0fa6ec",
       "byteAudit": "upstream-differs",
-      "catalogRevision": 1,
+      "catalogRevision": 2,
       "reviewed": {
         "by": "claude-autonomous-program",
         "date": "2026-08-05",
@@ -921,14 +921,14 @@
       "author": "LambdaTest",
       "license": "MIT",
       "sourceUrl": "https://github.com/LambdaTest/agent-skills",
-      "upstreamCommit": "0491a3a29aa18558d2c3c64ff09367adb976c56f",
+      "upstreamCommit": "255b20e66d02f44c40c832b7712272ce76b9fd81",
       "upstreamPath": "api-skill/popular-api-fetcher",
       "topics": [
         "build"
       ],
-      "contentHash": "3fa5fb0b901ff20c7e0d49532a88ce0fc2bf3284d0a6fc558c7779ec4e7b22eb",
+      "contentHash": "7fcbfbf6ab8efdca5063dbe5bb8721176277c120297bd00a338e210abb79b72b",
       "byteAudit": "upstream-differs",
-      "catalogRevision": 1,
+      "catalogRevision": 2,
       "reviewed": {
         "by": "claude-autonomous-program",
         "date": "2026-08-05",
@@ -943,14 +943,14 @@
       "author": "LambdaTest",
       "license": "MIT",
       "sourceUrl": "https://github.com/LambdaTest/agent-skills",
-      "upstreamCommit": "0491a3a29aa18558d2c3c64ff09367adb976c56f",
+      "upstreamCommit": "255b20e66d02f44c40c832b7712272ce76b9fd81",
       "upstreamPath": "api-skill/graphql-grpc-helper",
       "topics": [
         "build"
       ],
-      "contentHash": "e13dfc7c0f8319bdadceb8733b2d1ff7098185f7f878495f6713cd25e6e23b30",
+      "contentHash": "06a0d46a6341b4dc156764cc5c3f478fc7e621a46a2c59128cb936fa00c66aa8",
       "byteAudit": "upstream-differs",
-      "catalogRevision": 1,
+      "catalogRevision": 2,
       "reviewed": {
         "by": "claude-autonomous-program",
         "date": "2026-08-05",
@@ -965,14 +965,14 @@
       "author": "LambdaTest",
       "license": "MIT",
       "sourceUrl": "https://github.com/LambdaTest/agent-skills",
-      "upstreamCommit": "0491a3a29aa18558d2c3c64ff09367adb976c56f",
+      "upstreamCommit": "255b20e66d02f44c40c832b7712272ce76b9fd81",
       "upstreamPath": "api-skill/api-health-monitoring",
       "topics": [
         "build"
       ],
-      "contentHash": "6196a9f3f117a5e9bfdc02e5b81fca10a732e2257d3e85a8c8758911e3749060",
+      "contentHash": "ab9a5aab35d154e4baf9e443b9a8e4cbd6d3846800a0fd510f181e3a612fccd4",
       "byteAudit": "upstream-differs",
-      "catalogRevision": 1,
+      "catalogRevision": 2,
       "reviewed": {
         "by": "claude-autonomous-program",
         "date": "2026-08-05",
@@ -987,14 +987,14 @@
       "author": "LambdaTest",
       "license": "MIT",
       "sourceUrl": "https://github.com/LambdaTest/agent-skills",
-      "upstreamCommit": "0491a3a29aa18558d2c3c64ff09367adb976c56f",
+      "upstreamCommit": "255b20e66d02f44c40c832b7712272ce76b9fd81",
       "upstreamPath": "api-skill/api-inference-from-files",
       "topics": [
         "build"
       ],
-      "contentHash": "120e065e50ac44e7246d1cf89b46e545b4300122e00947b73effe6ea2faa0e2a",
+      "contentHash": "00518a4db40fcb64db1b1b016a7fb7dba554cf4b0301a1ada86372d089af5859",
       "byteAudit": "upstream-differs",
-      "catalogRevision": 1,
+      "catalogRevision": 2,
       "reviewed": {
         "by": "claude-autonomous-program",
         "date": "2026-08-05",
@@ -1009,14 +1009,14 @@
       "author": "LambdaTest",
       "license": "MIT",
       "sourceUrl": "https://github.com/LambdaTest/agent-skills",
-      "upstreamCommit": "0491a3a29aa18558d2c3c64ff09367adb976c56f",
+      "upstreamCommit": "255b20e66d02f44c40c832b7712272ce76b9fd81",
       "upstreamPath": "api-skill/api-integration-helper",
       "topics": [
         "build"
       ],
-      "contentHash": "4eba5508cc86f3f28978cc38bbe546d62f6add4cfba4cc7974da771266b15289",
+      "contentHash": "b176465f81275b3fda2d261c28104661fc1ad0d6884525f6567dde9ad6be4f55",
       "byteAudit": "upstream-differs",
-      "catalogRevision": 1,
+      "catalogRevision": 2,
       "reviewed": {
         "by": "claude-autonomous-program",
         "date": "2026-08-05",
@@ -1031,14 +1031,14 @@
       "author": "LambdaTest",
       "license": "MIT",
       "sourceUrl": "https://github.com/LambdaTest/agent-skills",
-      "upstreamCommit": "0491a3a29aa18558d2c3c64ff09367adb976c56f",
+      "upstreamCommit": "255b20e66d02f44c40c832b7712272ce76b9fd81",
       "upstreamPath": "api-skill/api-mocking",
       "topics": [
         "build"
       ],
-      "contentHash": "7c4eaad64535891bb26ddb883ef5d04fe72eb2ef57c47013b6a4f11d7cd2d6fe",
+      "contentHash": "1716b8a0acd8eeeaa9001bd48a3601221a06747ae6ab4a2fb2900897e47c346e",
       "byteAudit": "upstream-differs",
-      "catalogRevision": 1,
+      "catalogRevision": 2,
       "reviewed": {
         "by": "claude-autonomous-program",
         "date": "2026-08-05",
@@ -1053,14 +1053,14 @@
       "author": "LambdaTest",
       "license": "MIT",
       "sourceUrl": "https://github.com/LambdaTest/agent-skills",
-      "upstreamCommit": "0491a3a29aa18558d2c3c64ff09367adb976c56f",
+      "upstreamCommit": "255b20e66d02f44c40c832b7712272ce76b9fd81",
       "upstreamPath": "api-skill/api-ratelimit-helper",
       "topics": [
         "build"
       ],
-      "contentHash": "9239500674a838361945d10286a4ce40a2bbf50d0614ce6598da92bdd3e8cd50",
+      "contentHash": "73b1bb48cd5b2e522be6fa42f95165c8a050f5ad9c1efe2068b8e3c88362f56e",
       "byteAudit": "upstream-differs",
-      "catalogRevision": 1,
+      "catalogRevision": 2,
       "reviewed": {
         "by": "claude-autonomous-program",
         "date": "2026-08-05",
@@ -1075,14 +1075,14 @@
       "author": "LambdaTest",
       "license": "MIT",
       "sourceUrl": "https://github.com/LambdaTest/agent-skills",
-      "upstreamCommit": "0491a3a29aa18558d2c3c64ff09367adb976c56f",
+      "upstreamCommit": "255b20e66d02f44c40c832b7712272ce76b9fd81",
       "upstreamPath": "api-skill/api-sdk-generator",
       "topics": [
         "build"
       ],
-      "contentHash": "e0cf820ec05ae46afc721738415f1d114bd97e3e6b254d4283a4cf9032e78d6b",
+      "contentHash": "4278ae4227566651260121a69a7d2952611aa32270b08dec05b378dee22ee954",
       "byteAudit": "upstream-differs",
-      "catalogRevision": 1,
+      "catalogRevision": 2,
       "reviewed": {
         "by": "claude-autonomous-program",
         "date": "2026-08-05",
